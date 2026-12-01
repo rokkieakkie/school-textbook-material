@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1794558115055,
+      "tag": "0000_fearless_bloodaxe",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1794561960218,
+      "tag": "0001_talented_the_watchers",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1794967998076,
+      "tag": "0002_daffy_veda",
+      "breakpoints": true
+    }
+  ]
+}

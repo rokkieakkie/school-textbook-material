@@ -1,0 +1,38 @@
+{
+  "title": "The Multitude of Benefits from Space Exploration",
+  "paragraphs": [
+    "For decades, humanity has peered into the vast expanse of the cosmos, driven by an innate curiosity about our place in the universe. While some critics argue that space missions are exorbitant endeavors that divert resources from pressing terrestrial problems, the reality is quite the opposite. Space exploration is not a luxury; it is a fundamental catalyst for scientific progress, economic growth, and the long-term survival of human civilization.",
+    "One of the most tangible benefits of space exploration is the development of spinoff technologies. Innovations originally designed to solve the harsh challenges of outer space frequently find practical applications in our daily lives. From advanced satellite communication and GPS navigation to life-saving medical imaging devices and lightweight materials, the technological breakthroughs born from space programs have revolutionized global industries and improved human well-being.",
+    "Furthermore, studying celestial bodies provides critical insights into Earth’s climate and delicate ecosystems. By observing neighboring planets like Venus and Mars, atmospheric scientists can better understand extreme weather patterns, atmospheric collapse, and the greenhouse effect. Space-based satellites also offer indispensable data for monitoring deforestation, tracking global warming, and predicting natural disasters, thereby empowering humanity to protect our home planet."
+  ],
+  "blankTests": [
+    [
+      ["peered into", "expanse", "innate", "exorbitant", "divert", "terrestrial", "catalyst"],
+      ["tangible", "spinoff", "originally", "practical applications", "lightweight", "breakthroughs"],
+      ["celestial bodies", "insights", "ecosystems", "collapse", "indispensable", "deforestation", "empowering"]
+    ],
+    [
+      ["humanity", "cosmos", "curiosity", "endeavors", "pressing", "fundamental", "survival"],
+      ["development", "Innovations", "harsh", "satellite communication", "medical imaging", "revolutionized", "well-being"],
+      ["delicate", "neighboring", "weather patterns", "greenhouse effect", "monitoring", "predicting"]
+    ]
+  ],
+  "trueFalseTests": [
+    [
+      [1, "Some critics object to space missions because they believe the money and resources are needed for urgent problems on Earth.", true, ""],
+      [1, "The author describes space exploration as a luxury that societies can afford only after they solve their problems on Earth.", false, "The author calls space exploration a fundamental catalyst for progress, growth, and long-term survival."],
+      [2, "The passage uses medical imaging to show how a technology first developed in hospitals was later adapted for space missions.", false, "The example illustrates the opposite direction: technology developed through space programs found a use in medicine on Earth."],
+      [2, "Lightweight materials are among the examples the author gives of space technology benefiting industries on Earth.", true, ""],
+      [3, "Studying the atmospheres of Venus and Mars can help scientists understand the greenhouse effect on Earth.", true, ""],
+      [3, "The author describes satellite data as helpful for studying natural disasters only after they occur.", false, "Satellites also provide data that help scientists predict natural disasters."]
+    ],
+    [
+      [1, "According to the opening paragraph, the main reason humans first looked into the cosmos was the prospect of economic growth.", false, "The opening sentence attributes this interest to an innate curiosity about our place in the universe."],
+      [1, "The author links space exploration both to scientific progress and to the long-term survival of human civilization.", true, ""],
+      [2, "A device created to solve a problem in outer space and later used in everyday life fits the passage’s description of a spinoff technology.", true, ""],
+      [2, "The examples of technological breakthroughs in paragraph 2 are limited to ways of transmitting information or finding a location.", false, "The examples also include medical imaging devices and lightweight materials."],
+      [3, "Paragraph 3 attributes the monitoring of deforestation on Earth to observations of Venus and Mars.", false, "Space-based satellites provide the data used to monitor deforestation. Observations of Venus and Mars help explain atmospheric processes."],
+      [3, "In paragraph 3, tracking global warming is one way satellite data can help humanity protect Earth.", true, ""]
+    ]
+  ]
+}

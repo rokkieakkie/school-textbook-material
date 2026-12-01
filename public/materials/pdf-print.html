@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>자료 인쇄</title>
+<style>html,body,iframe{width:100%;height:100%;border:0;margin:0}body{font:16px Arial,sans-serif}iframe{display:block}</style></head>
+<body><script type="module">
+const file = new URLSearchParams(location.search).get('file');
+const pdf = file && new URL(file,location.href);
+if (pdf && pdf.origin === location.origin && pdf.pathname.startsWith('/api/materials/')) {
+  const frame = document.createElement('iframe');
+  frame.title = '자료 인쇄 미리보기';
+  frame.addEventListener('load', () => {
+    try { frame.contentWindow.focus(); frame.contentWindow.print(); }
+    catch { location.replace(pdf.href); }
+  }, {once:true});
+  frame.src = pdf.href;
+  document.body.append(frame);
+} else document.body.textContent = '인쇄할 자료가 없습니다.';
+</script></body></html>

@@ -1,0 +1,25 @@
+.material-preview-bar{position:sticky;top:0;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid #dce3d3;background:#fafbf7;color:#244e42;font:14px Arial,sans-serif}
+.material-preview-bar h1{font-size:16px;margin:0;font-weight:700;white-space:nowrap}
+.material-preview-bar button,.material-preview-bar a{padding:8px 12px;border:1px solid #b8c5b0;border-radius:5px;background:#fff;color:#244e42;text-decoration:none;white-space:nowrap;font:inherit;cursor:pointer}
+.material-preview-bar button:last-child,.material-preview-bar a:last-child{background:#244e42;border-color:#244e42;color:#fff}
+.material-print-link{display:inline-block;padding:10px 16px;border:0;border-radius:5px;background:#244e42!important;color:white!important;text-decoration:none;font:14px Arial,sans-serif}
+.blank-tabs-print[hidden]{display:none!important}
+@media print{.material-preview-bar,.material-print-link{display:none!important}.blank-document-panel>.blank-recovered-key:first-child,.blank-document-panel>.pagebreak:first-child{break-before:auto;page-break-before:auto}}
+
+[data-print-unavailable]{padding:10px 16px;margin:0;color:#244e42;background:#fafbf7;font:14px Arial,sans-serif}
+@media print{[data-print-unavailable]{display:none!important}}
+
+/* Keep the answer key on one A4 sheet; student questions retain their layout. */
+@media print {
+  #answers.voca-paper {font-size:9.5pt;line-height:1.18;}
+  #answers.voca-paper .voca-paper-label {font-size:9pt;margin:0 0 4px;}
+  #answers.voca-paper .voca-paper-title {font-size:14pt;line-height:1.15;margin:0 0 7px;}
+  #answers.voca-paper p {font-size:9.5pt;line-height:1.18;margin:3px 0;white-space:normal;}
+  #answers.voca-paper .word-bank {font-size:9.5pt;line-height:1.2;padding:6px 8px;margin:5px 0 8px;}
+  #answers.voca-paper .voca-test-section {margin:9px 0 0;}
+  #answers.voca-paper .voca-section-title {font-size:10pt;line-height:1.15;margin:0 0 3px;}
+  #answers.voca-paper .voca-directions {font-size:8.5pt;line-height:1.15;margin:0 0 5px;padding:3px 7px;}
+  #answers.voca-paper .voca-question {margin:4px 0;}
+  #answers.voca-paper .voca-question>.item {margin:0 0 2px;padding-left:22px;}
+  #answers.voca-paper .voca-options {font-size:9.5pt;line-height:1.15;margin:0 0 4px;padding-left:22px;}
+}

@@ -1,0 +1,10 @@
+
+.cloze-choice,.cloze-word_order{white-space:normal}
+.word-order-space{font:10pt/1.8 Georgia,"Times New Roman",serif;margin-top:10px}
+.word-order-line{display:inline-block;width:calc(100% - 3em);height:1.2em;border-bottom:1px solid #333;vertical-align:baseline}
+@media print{.word-order-space{font-size:9pt;margin-top:7px}}
+@media print {
+  .passage, .blank-set-1 .passage { line-height:1.17; }
+  .paragraph { margin-bottom:3pt; }
+  .cloze-line { max-width:12ch; }
+}

@@ -1,0 +1,26 @@
+[
+  [
+    [1, "Lord Byron reportedly kept a bear in his room while he was a student at Cambridge.", true, null],
+    [2, "The group that saw the artist in a suit gave the artwork a more favorable response.", false, "The group that saw the artist in unusual clothes liked the same artwork more."],
+    [3, "By the standards of Michelangelo’s time, his bathing habits would have made him stand out.", false, "Bathing rarely was common in Michelangelo’s time, when people had less convenient access to water."],
+    [4, "Shakespeare wrote many of his works within the literary conventions of his day.", true, null],
+    [4, "The author uses Bach to show that a composer could produce original work within strict musical rules.", true, null],
+    [5, "Peter Drucker was the psychologist who set out to interview creative people for a book.", false, "Mihaly Csikszentmihalyi was the psychologist conducting the interviews. Peter Drucker was the business consultant he invited."],
+    [6, "Drucker welcomed the label “creative” as an accurate description of himself.", false, "Drucker questioned what “creative” meant and declined to describe himself that way."],
+    [6, "Drucker’s remark about a wastepaper basket suggests that declining invitations helped him stay productive.", true, null],
+    [7, "Ninety-one was the total number of people Csikszentmihalyi invited to take part in his research.", false, "Csikszentmihalyi sent several hundred invitations. Ninety-one people agreed to be interviewed."],
+    [8, "The author suggests that people may develop creativity through habits they can choose to practice.", true, null]
+  ],
+  [
+    [1, "Tesla’s claim about two hours of sleep referred to how long he slept at a time.", true, null],
+    [2, "The two groups in the artist study were shown different works of art.", false, "Both groups saw identical artwork. Only the artist’s appearance in the photograph changed."],
+    [2, "The researchers say people tend to picture creative artists as willing to break social rules.", true, null],
+    [3, "The author presents Steve Jobs’s fruit diet as an eating habit unique to him.", false, "Other people also followed fruit-based diets, including some vegans."],
+    [4, "The passage describes Shakespeare’s family life as more unusual than the plays and poems he wrote.", false, "Shakespeare largely followed literary conventions and lived a quiet family life with his wife and three children."],
+    [5, "Drucker thanked Csikszentmihalyi for the invitation even though he declined the interview.", true, null],
+    [6, "In his reply, Drucker treats creativity as a more useful idea than productivity.", false, "Drucker said he believed in productivity and questioned the idea of creativity."],
+    [7, "Drucker gave careful use of his time an especially important role in his achievements.", true, null],
+    [7, "The people Csikszentmihalyi contacted included scientists as well as writers and artists.", true, null],
+    [8, "The author concludes that developing good habits guarantees that a person will become a genius.", false, "The author says effort and good habits might help people develop creativity. The word “might” leaves the outcome open."]
+  ]
+]

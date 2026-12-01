@@ -1,0 +1,12 @@
+.answer-key .correction {
+  color: #bf0000;
+  font-size: 14px;
+  line-height: 1.35;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+@media print {
+  .answer-key .correction { font-size: 10pt; line-height: 1.25; }
+  .answer-key .question-item:not(:last-child) { margin-bottom: 14pt; }
+}

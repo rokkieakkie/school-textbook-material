@@ -1,0 +1,14 @@
+.blank-tabs-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;max-width:210mm;margin:18px auto 0;padding:0 16px}
+.blank-tabs-toolbar button{background:#fff;color:#244e42;border:1px solid #b8c5b0;font-size:14px}
+.blank-tabs-toolbar [aria-selected=true]{background:#244e42;color:#fff;border-color:#244e42}
+.blank-tabs-print{margin-left:auto}
+.blank-tabs-print button{background:#244e42;color:#fff}
+.blank-tabs-toolbar button:focus-visible{outline:2px solid #244e42;outline-offset:2px}
+.blank-document-panel[hidden],.blank-tabs-print[hidden]{display:none!important}
+.blank-tabs-shell>main{margin-top:12px}
+@media print{
+ .blank-tabs-toolbar{display:none!important}
+ .blank-tabs-shell>main{margin:0}
+ .blank-document-panel>.pagebreak:first-child,.blank-document-panel>.blank-recovered-key:first-child{break-before:auto;page-break-before:auto}
+ [data-blank-print=questions] #blank-document-answers,[data-blank-print=answers] #blank-document-questions{display:none!important}
+}

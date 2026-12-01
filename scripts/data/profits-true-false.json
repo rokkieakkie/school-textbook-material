@@ -1,0 +1,126 @@
+[
+  [
+    [
+      1,
+      "CSR involves including social and environmental concerns in a company’s operations.",
+      true,
+      "CSR includes social and environmental concerns in company operations."
+    ],
+    [
+      2,
+      "Volkswagen had received positive publicity for its engines before its deception was discovered.",
+      true,
+      "Volkswagen had gained positive publicity for its ‘clean’ engines before it was caught."
+    ],
+    [
+      2,
+      "Volkswagen programmed its cars to activate emissions controls only during normal road use.",
+      false,
+      "The controls were programmed to operate only during laboratory testing."
+    ],
+    [
+      3,
+      "A cost-benefit analysis estimates the strengths and weaknesses of a product, service, or strategy.",
+      true,
+      "This is the definition of a cost-benefit analysis given in the passage."
+    ],
+    [
+      3,
+      "Unilever’s study found that four out of five customers actually chose eco-friendly brands.",
+      false,
+      "Only one in three chose eco-friendly brands. Four out of five refers to a different poll about the importance of climate change."
+    ],
+    [
+      4,
+      "According to the passage, a factory manager who slows production to follow safety rules is more likely to be rewarded than punished.",
+      false,
+      "The manager is more likely to be punished than rewarded."
+    ],
+    [
+      4,
+      "An employee who prevents oil spills is more likely to be rewarded than one who quickly fixes an oil spill.",
+      false,
+      "The employee with no oil spills is less likely to be rewarded than one who fixes a spill quickly."
+    ],
+    [
+      5,
+      "Friedman believed that individuals were the appropriate agents of social causes.",
+      true,
+      "He believed that individuals, rather than corporations, should act on social causes."
+    ],
+    [
+      5,
+      "Supporters of Friedman’s theory would hold fast-food companies responsible for customers littering.",
+      false,
+      "The passage says that supporters of his theory would answer no."
+    ],
+    [
+      6,
+      "Companies use ESG standards to communicate their commitment to social responsibility to investors.",
+      true,
+      "ESG provides quantifiable standards for communicating that commitment to investors."
+    ]
+  ],
+  [
+    [
+      1,
+      "Starbucks has reached ninety-nine percent ethically-sourced coffee and contributed millions of hours of community service.",
+      true,
+      "Paragraph 1 gives both achievements as examples of Starbucks meeting its CSR milestones."
+    ],
+    [
+      1,
+      "CSR has become less important to corporate strategies because the public is losing interest in social and environmental protection.",
+      false,
+      "CSR has become increasingly important because much of the public demands social and environmental protection."
+    ],
+    [
+      2,
+      "Companies with CSR initiatives tend to receive less sympathetic treatment in the media.",
+      false,
+      "They receive more sympathetic treatment because people believe they care more for their customers."
+    ],
+    [
+      2,
+      "By the time Volkswagen was caught, its deceptive software had already been installed in more than eleven million cars worldwide.",
+      true,
+      "Paragraph 2 states that the software had been installed in over eleven million cars before Volkswagen was caught."
+    ],
+    [
+      3,
+      "The passage describes CSR initiatives as inexpensive because maintaining safety and eco-friendliness costs little.",
+      false,
+      "CSR initiatives are described as expensive because maintaining safety, eco-friendliness, and responsibility costs money."
+    ],
+    [
+      4,
+      "In some companies, environmentally and socially responsible practices can give employees a sense of pride.",
+      true,
+      "Paragraph 4 acknowledges this benefit, while explaining that it does not apply to all companies."
+    ],
+    [
+      5,
+      "Friedman argued that a corporation’s responsibility is to meet the desires of its shareholders.",
+      true,
+      "His theory describes the corporation’s only responsibility as meeting the desires of its employers, identified as shareholders."
+    ],
+    [
+      5,
+      "Friedman’s view requires companies to adopt social policies that reduce profits even when investors want to maximize profits.",
+      false,
+      "According to this view, managers must avoid policies that reduce profits when investors want to maximize them."
+    ],
+    [
+      6,
+      "ESG standards encourage companies to make measurable commitments while providing a financial incentive.",
+      true,
+      "The standards require companies to regulate their commitments in measurable ways and give them a financial incentive to do so."
+    ],
+    [
+      6,
+      "The author concludes that ESG standards have definitely produced meaningful change rather than corporate jargon.",
+      false,
+      "The author leaves this question open and ends with “Time will tell.”"
+    ]
+  ]
+]

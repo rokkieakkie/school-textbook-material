@@ -1,0 +1,9 @@
+/* One frame for each continuous reading passage, on screen and in print. */
+.general-passage-group{border:1px solid #888;padding:12px;margin:10px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.general-passage-group>p{border:0;margin:0 0 14px}
+.general-passage-group>p:not(.item){padding:0}
+.general-passage-group>p:last-child{margin-bottom:0}
+.general-passage-group>.empty{display:none}
+.general-passage-group>.empty:has(.number){display:block;height:auto}
+.general-passage-group>.empty>.number{position:static}
+@media print{.general-passage-group{break-inside:auto}.general-passage-group>p{break-inside:avoid}.general-passage-group>.general-passage-heading{break-after:avoid}}

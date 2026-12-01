@@ -1,0 +1,150 @@
+{
+  "paragraphs": [
+    "Corporate Social Responsibility (CSR) is a management concept that means companies include social and environmental concerns in their operations and hold themselves responsible for their actions. For example, the Starbucks Coffee Company has set and met many CSR milestones. They’ve reached ninety-nine percent ethically-sourced coffee and contributed millions of hours of community service. CSR has become an increasingly important part of corporate strategies since much of the public demands social and environmental protection. Yet, some people still argue that CSR is a misleading, wasteful, and unproductive practice.",
+    "The benefit for companies that take part in CSR initiatives is that it boosts brand value. Companies with CSR initiatives get more sympathetic treatment in the media. This is because people believe that CSR-committed companies care more for their customers. But there is good reason to believe that some companies don’t take CSR seriously and only do the minimum needed to benefit without taking on extra expenses. Take, for example, the Volkswagen emissions scandal in 2015. The United States Environmental Protection Agency found that Volkswagen had knowingly broken the rules in the Clean Air Act by programming its cars to turn on emissions controls only during laboratory testing. This happened after the company had gained lots of positive publicity for its “clean” engines. By the time Volkswagen was caught, this software had been installed in over 11 million cars worldwide.",
+    "Another criticism of CSR initiatives is they’re expensive. Maintaining safety, eco-friendliness, and responsibility costs money. Almost all companies judge their production process by doing a cost-benefit analysis (CBA). A CBA is an organized way of estimating the strengths and weaknesses of a product, service, or strategy. Unfortunately, many companies find that the increase in production cost isn’t recovered by sales when adopting CSR policies. A poll in New Zealand found that four out of five people believed climate change to be an important issue. Yet, an international study of 20,000 customers by consumer-goods supplier Unilever found that only one in three people actually chose to buy eco-friendly brands. Thus, people’s words aren’t very reliable for predicting their buying habits.",
+    "CSR initiatives can also be demotivating. Certainly, there are companies whose practices give employees a sense of pride by being environmentally and socially responsible. However, this is not true for all. Typically, employees that reduce profits are punished for it. For example, a factory manager is more likely to be punished for slowing down production to follow safety rules than to be rewarded. Much of this is because avoiding disaster isn’t as easily noticed as solving problems. To illustrate, imagine an employee working in the oil industry. This person is less likely to be rewarded for having no oil spills than an employee who fixes an oil spill incident quickly.",
+    "Perhaps the biggest conflict at the heart of CSR is whether or not companies should even be held responsible for regulating themselves. Nobel prize-winning economist Milton Friedman argued in a 1970 essay titled “A Friedman Doctrine: The Social Responsibility of Business is to Increase Its Profits” that a company has no social responsibility to the public or society. His theory states that a corporation’s only responsibility is to meet the desires of its employers (shareholders). And since many investors want to maximize profits, people who run corporations have to avoid policies that reduce profits. Friedman believed that the only appropriate agents of social causes are individuals. To illustrate, consider fast-food chains. Are those chains responsible for obesity? Are they accountable for customers littering? For those who support Friedman’s theory, the answer would be no.",
+    "Although there are many criticisms of CSR policies, public demand is starting to change many corporations’ attitudes about the part they have to play. In fact, many companies have adopted a quantifiable set of standards known as environmental, social, and corporate governance criteria, or ESG, to communicate to investors their companies’ commitment to social responsibility. This set of standards forces companies to regulate their commitments in measurable ways while giving them a financial incentive to do so. But is this meaningful change or just more corporate jargon? Time will tell."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "paragraph": 1,
+      "answer": "operations",
+      "type": "blank"
+    },
+    {
+      "number": 2,
+      "paragraph": 1,
+      "answer": "contributed",
+      "type": "blank"
+    },
+    {
+      "number": 3,
+      "paragraph": 1,
+      "answer": "protection",
+      "type": "blank"
+    },
+    {
+      "number": 4,
+      "paragraph": 2,
+      "answer": "in",
+      "type": "blank"
+    },
+    {
+      "number": 5,
+      "paragraph": 2,
+      "answer": "minimum",
+      "type": "blank"
+    },
+    {
+      "number": 6,
+      "paragraph": 2,
+      "answer": "laboratory testing",
+      "type": "blank"
+    },
+    {
+      "number": 7,
+      "paragraph": 2,
+      "answer": "installed",
+      "type": "blank"
+    },
+    {
+      "number": 8,
+      "paragraph": 3,
+      "answer": "strengths",
+      "type": "blank"
+    },
+    {
+      "number": 9,
+      "paragraph": 3,
+      "answer": "adopting",
+      "type": "blank"
+    },
+    {
+      "number": 10,
+      "paragraph": 3,
+      "answer": "supplier",
+      "type": "blank"
+    },
+    {
+      "number": 11,
+      "paragraph": 3,
+      "answer": "Thus",
+      "type": "choice",
+      "choices": [
+        "However",
+        "Thus",
+        "For example"
+      ]
+    },
+    {
+      "number": 12,
+      "paragraph": 4,
+      "answer": "whose",
+      "type": "choice",
+      "choices": [
+        "which",
+        "whose"
+      ]
+    },
+    {
+      "number": 13,
+      "paragraph": 4,
+      "answer": "Typically",
+      "type": "blank"
+    },
+    {
+      "number": 14,
+      "paragraph": 4,
+      "answer": "who fixes an oil spill incident quickly",
+      "type": "word_order",
+      "words": [
+        "quickly",
+        "oil",
+        "who",
+        "an",
+        "incident",
+        "fixes",
+        "spill"
+      ]
+    },
+    {
+      "number": 15,
+      "paragraph": 5,
+      "answer": "whether",
+      "type": "blank"
+    },
+    {
+      "number": 16,
+      "paragraph": 5,
+      "answer": "desires",
+      "type": "blank"
+    },
+    {
+      "number": 17,
+      "paragraph": 5,
+      "answer": "obesity",
+      "type": "blank"
+    },
+    {
+      "number": 18,
+      "paragraph": 6,
+      "answer": "public demand",
+      "type": "blank"
+    },
+    {
+      "number": 19,
+      "paragraph": 6,
+      "answer": "governance",
+      "type": "blank"
+    },
+    {
+      "number": 20,
+      "paragraph": 6,
+      "answer": "financial",
+      "type": "blank"
+    }
+  ]
+}

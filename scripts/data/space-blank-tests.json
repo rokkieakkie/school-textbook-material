@@ -1,0 +1,514 @@
+{
+  "title": "Why Explore Space?",
+  "grade": 2,
+  "unit": 6,
+  "lesson": 1,
+  "source": "app/space-passage.ts (textbook transcription)",
+  "paragraphs": [
+    "Space exploration has been the dream of humanity for thousands of years; it’s drawn huge public interest and investment, with high-profile CEOs such as Elon Musk, Jeff Bezos, and Richard Branson all building their own commercial space agencies. Yet, despite the challenges, opportunities, and appeal of space, governments are far less eager to spend than most citizens assume when it comes to funding national space programs. In 2018, the average American believed that the National Aeronautics and Space Administration, or NASA, received 6.4 percent of tax dollars, and they wished to increase its funding to 7.5 percent. In truth, however, NASA’s funding was only 0.5 percent of the national budget, and even at its absolute peak in the Apollo era, it had only reached 4.5 percent. The 0.5 percent that NASA received in 2021 was equal to $23.27 billion—a small increase from the previous year but short of the $25 billion proposed by then-President Trump.",
+    "This conflict between humanity’s goals and the realities of paying for them raises a very important question about space programs: why are they so hard to fund? When it comes to space exploration, there’s sometimes the notion that it’s wasteful and that we shouldn’t spend money on problems in space when there are so many on Earth. So when it’s time to decide who gets government funds, space agencies are often low on the list of priorities.",
+    "But wait: is space exploration wasteful? As with any industry, there is some “waste.” Rockets, for instance, cost millions of dollars but typically can only be used once (a problem many space agencies are working to fix). However, from the enormous expenses come many clear benefits. Knowledge gained through space exploration can help to advance other areas of science, prevent future extinction events, and produce technologies useful here on Earth.",
+    "For example, in 2015, NASA launched the Soil Moisture Active Passive (SMAP), a satellite that maps water content in the soil around the globe and identifies whether soils are frozen or thawed. This technology helps scientists understand the links between Earth’s water, energy, and carbon cycles and their effects on weather and climate. Thus, SMAP can improve our ability to predict natural disasters such as droughts. This powerful tool is free to the public, so people around the world can benefit from the data it collects. In addition, SMAP is relatively cheap when considering the cost of damage from natural disasters; for example, in 2012, droughts throughout the American Midwest caused harvest failures equal to $30 billion.",
+    "NASA also protects us from potential extinction events through the development and monitoring of asteroid warning systems. Asteroids are rocks in space that travel around the sun and sometimes cross paths with Earth. To prevent one from hitting the Earth, NASA is designing technologies such as the Double Asteroid Redirection Test (DART). DART will test the use of a spacecraft to deflect approaching asteroids and will potentially become the first planetary defense system. Besides defending Earth, NASA is working on colonizing Mars, a project that could make humanity an interplanetary species and ensure our long-term survival.",
+    "Another benefit of space exploration is the creation of technologies we use in other areas. GPS, one of the world’s most important communication systems, was built from technologies invented at NASA. In the 1960s, NASA scientists built a network of radio telescopes that were meant to capture images of quasars in distant galaxies. In the following decades, scientists reversed this process to determine the precise location of the telescopes and create a picture of the Earth’s shape and orientation; this led to the development of positioning satellites and GPS. That’s not all—space exploration technologies have also been used in other fields. The word “pixel,” often used in computer programming, was first used by NASA to describe how images from space could be transmitted back to Earth.",
+    "Even with small budgets, space agencies around the world further humanity’s understanding of our universe. What NASA alone has done can be considered nothing short of astonishing. If it can achieve so much with just 0.5 percent of the US national budget, imagine what space agencies could do with the whole world’s support."
+  ],
+  "sets": [
+    {
+      "set": 1,
+      "questions": [
+        {
+          "number": 1,
+          "original_number": 1,
+          "paragraph": 1,
+          "answer": "humanity",
+          "start": 40,
+          "end": 48
+        },
+        {
+          "number": 2,
+          "original_number": 2,
+          "paragraph": 1,
+          "answer": "investment",
+          "start": 109,
+          "end": 119
+        },
+        {
+          "number": 3,
+          "original_number": 3,
+          "paragraph": 1,
+          "answer": "funding",
+          "start": 393,
+          "end": 400
+        },
+        {
+          "number": 4,
+          "original_number": 4,
+          "paragraph": 1,
+          "answer": "budget",
+          "start": 694,
+          "end": 700
+        },
+        {
+          "number": 5,
+          "original_number": 5,
+          "paragraph": 2,
+          "answer": "conflict",
+          "start": 5,
+          "end": 13
+        },
+        {
+          "number": 6,
+          "original_number": 6,
+          "paragraph": 2,
+          "answer": "priorities",
+          "start": 432,
+          "end": 442
+        },
+        {
+          "number": 7,
+          "original_number": 7,
+          "paragraph": 3,
+          "answer": "expenses",
+          "start": 249,
+          "end": 257
+        },
+        {
+          "number": 8,
+          "original_number": 8,
+          "paragraph": 3,
+          "answer": "advance",
+          "start": 339,
+          "end": 346
+        },
+        {
+          "number": 9,
+          "original_number": 9,
+          "paragraph": 4,
+          "answer": "thawed",
+          "start": 185,
+          "end": 191
+        },
+        {
+          "number": 10,
+          "original_number": 10,
+          "paragraph": 4,
+          "answer": "predict",
+          "start": 376,
+          "end": 383
+        },
+        {
+          "number": 11,
+          "original_number": 11,
+          "paragraph": 4,
+          "answer": "droughts",
+          "start": 410,
+          "end": 418
+        },
+        {
+          "number": 12,
+          "original_number": 12,
+          "paragraph": 5,
+          "answer": "extinction",
+          "start": 37,
+          "end": 47
+        },
+        {
+          "number": 13,
+          "original_number": 13,
+          "paragraph": 5,
+          "answer": "deflect",
+          "start": 382,
+          "end": 389
+        },
+        {
+          "number": 14,
+          "original_number": 14,
+          "paragraph": 5,
+          "answer": "colonizing",
+          "start": 520,
+          "end": 530
+        },
+        {
+          "number": 15,
+          "original_number": 15,
+          "paragraph": 6,
+          "answer": "quasars",
+          "start": 303,
+          "end": 310
+        },
+        {
+          "number": 16,
+          "original_number": 16,
+          "paragraph": 6,
+          "answer": "galaxies",
+          "start": 322,
+          "end": 330
+        },
+        {
+          "number": 17,
+          "original_number": 17,
+          "paragraph": 6,
+          "answer": "pixel",
+          "start": 658,
+          "end": 663
+        },
+        {
+          "number": 18,
+          "original_number": 18,
+          "paragraph": 7,
+          "answer": "further",
+          "start": 57,
+          "end": 64
+        },
+        {
+          "number": 19,
+          "original_number": 19,
+          "paragraph": 7,
+          "answer": "astonishing",
+          "start": 167,
+          "end": 178
+        },
+        {
+          "number": 20,
+          "original_number": 20,
+          "paragraph": 7,
+          "answer": "support",
+          "start": 315,
+          "end": 322
+        }
+      ]
+    },
+    {
+      "set": 2,
+      "questions": [
+        {
+          "number": 1,
+          "original_number": 1,
+          "paragraph": 1,
+          "answer": "commercial",
+          "start": 218,
+          "end": 228
+        },
+        {
+          "number": 2,
+          "original_number": 2,
+          "paragraph": 1,
+          "answer": "eager",
+          "start": 335,
+          "end": 340
+        },
+        {
+          "number": 3,
+          "original_number": 3,
+          "paragraph": 1,
+          "answer": "when it comes to",
+          "start": 376,
+          "end": 392,
+          "hint": "= about"
+        },
+        {
+          "number": 4,
+          "original_number": 4,
+          "paragraph": 1,
+          "answer": "peak",
+          "start": 727,
+          "end": 731
+        },
+        {
+          "number": 5,
+          "original_number": 5,
+          "paragraph": 2,
+          "answer": "realities",
+          "start": 47,
+          "end": 56
+        },
+        {
+          "number": 6,
+          "original_number": 6,
+          "paragraph": 2,
+          "answer": "notion",
+          "start": 219,
+          "end": 225
+        },
+        {
+          "number": 7,
+          "original_number": 8,
+          "paragraph": 3,
+          "answer": "benefits",
+          "start": 274,
+          "end": 282
+        },
+        {
+          "number": 8,
+          "original_number": 7,
+          "paragraph": 3,
+          "answer": "Knowledge",
+          "start": 284,
+          "end": 293
+        },
+        {
+          "number": 9,
+          "original_number": 9,
+          "paragraph": 4,
+          "answer": "identifies",
+          "start": 146,
+          "end": 156
+        },
+        {
+          "number": 10,
+          "original_number": 10,
+          "paragraph": 4,
+          "answer": "cycles",
+          "start": 289,
+          "end": 295
+        },
+        {
+          "number": 11,
+          "original_number": 11,
+          "paragraph": 4,
+          "answer": "data",
+          "start": 510,
+          "end": 514
+        },
+        {
+          "number": 12,
+          "original_number": 12,
+          "paragraph": 5,
+          "answer": "monitoring",
+          "start": 83,
+          "end": 93
+        },
+        {
+          "number": 13,
+          "original_number": 13,
+          "paragraph": 5,
+          "answer": "approaching",
+          "start": 390,
+          "end": 401
+        },
+        {
+          "number": 14,
+          "original_number": 14,
+          "paragraph": 5,
+          "answer": "interplanetary",
+          "start": 575,
+          "end": 589
+        },
+        {
+          "number": 15,
+          "original_number": 15,
+          "paragraph": 6,
+          "answer": "reversed",
+          "start": 369,
+          "end": 377
+        },
+        {
+          "number": 16,
+          "original_number": 16,
+          "paragraph": 6,
+          "answer": "precise",
+          "start": 408,
+          "end": 415
+        },
+        {
+          "number": 17,
+          "original_number": 17,
+          "paragraph": 6,
+          "answer": "location",
+          "start": 416,
+          "end": 424
+        },
+        {
+          "number": 18,
+          "original_number": 18,
+          "paragraph": 6,
+          "answer": "orientation",
+          "start": 489,
+          "end": 500
+        },
+        {
+          "number": 19,
+          "original_number": 19,
+          "paragraph": 6,
+          "answer": "transmitted",
+          "start": 768,
+          "end": 779
+        },
+        {
+          "number": 20,
+          "original_number": 20,
+          "paragraph": 7,
+          "answer": "budget",
+          "start": 247,
+          "end": 253
+        }
+      ]
+    },
+    {
+      "set": 3,
+      "questions": [
+        {
+          "number": 1,
+          "original_number": 1,
+          "paragraph": 1,
+          "answer": "challenges",
+          "start": 262,
+          "end": 272
+        },
+        {
+          "number": 2,
+          "original_number": 2,
+          "paragraph": 1,
+          "answer": "opportunities",
+          "start": 274,
+          "end": 287
+        },
+        {
+          "number": 3,
+          "original_number": 3,
+          "paragraph": 1,
+          "answer": "tax dollars",
+          "start": 554,
+          "end": 565
+        },
+        {
+          "number": 4,
+          "original_number": 4,
+          "paragraph": 2,
+          "answer": "fund",
+          "start": 155,
+          "end": 159
+        },
+        {
+          "number": 5,
+          "original_number": 5,
+          "paragraph": 2,
+          "answer": "wasteful",
+          "start": 236,
+          "end": 244
+        },
+        {
+          "number": 6,
+          "original_number": 6,
+          "paragraph": 2,
+          "answer": "funds",
+          "start": 381,
+          "end": 386
+        },
+        {
+          "number": 7,
+          "original_number": 7,
+          "paragraph": 3,
+          "answer": "enormous",
+          "start": 240,
+          "end": 248
+        },
+        {
+          "number": 8,
+          "original_number": 8,
+          "paragraph": 3,
+          "answer": "exploration",
+          "start": 315,
+          "end": 326
+        },
+        {
+          "number": 9,
+          "original_number": 9,
+          "paragraph": 4,
+          "answer": "launched",
+          "start": 27,
+          "end": 35
+        },
+        {
+          "number": 10,
+          "original_number": 10,
+          "paragraph": 4,
+          "answer": "links",
+          "start": 241,
+          "end": 246
+        },
+        {
+          "number": 11,
+          "original_number": 11,
+          "paragraph": 4,
+          "answer": "relatively",
+          "start": 549,
+          "end": 559
+        },
+        {
+          "number": 12,
+          "original_number": 12,
+          "paragraph": 4,
+          "answer": "failures",
+          "start": 704,
+          "end": 712
+        },
+        {
+          "number": 13,
+          "original_number": 13,
+          "paragraph": 5,
+          "answer": "potential",
+          "start": 27,
+          "end": 36
+        },
+        {
+          "number": 14,
+          "original_number": 14,
+          "paragraph": 5,
+          "answer": "warning",
+          "start": 106,
+          "end": 113
+        },
+        {
+          "number": 15,
+          "original_number": 15,
+          "paragraph": 5,
+          "answer": "ensure",
+          "start": 602,
+          "end": 608
+        },
+        {
+          "number": 16,
+          "original_number": 16,
+          "paragraph": 5,
+          "answer": "survival",
+          "start": 623,
+          "end": 631
+        },
+        {
+          "number": 17,
+          "original_number": 17,
+          "paragraph": 6,
+          "answer": "creation",
+          "start": 44,
+          "end": 52
+        },
+        {
+          "number": 18,
+          "original_number": 18,
+          "paragraph": 6,
+          "answer": "capture",
+          "start": 285,
+          "end": 292
+        },
+        {
+          "number": 19,
+          "original_number": 19,
+          "paragraph": 6,
+          "answer": "shape",
+          "start": 479,
+          "end": 484
+        },
+        {
+          "number": 20,
+          "original_number": 20,
+          "paragraph": 7,
+          "answer": "nothing short of",
+          "start": 150,
+          "end": 166
+        }
+      ]
+    }
+  ]
+}

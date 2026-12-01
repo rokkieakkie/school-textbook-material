@@ -1,0 +1,43 @@
+.automation-sheet .source-passage {
+  border: 0;
+  padding: 0;
+  font: 12pt/1.78 Georgia, "Times New Roman", serif;
+}
+.automation-sheet .source-passage p {
+  margin: 0 0 7mm;
+}
+.automation-sheet .source-passage p:last-child {
+  margin-bottom: 0;
+}
+.automation-sheet .source-blank {
+  width: calc(var(--blank-width, 8ch) + 2ch);
+  min-width: 12ch;
+  max-width: 100%;
+}
+.automation-sheet .continuation {
+  border-bottom: 1px solid #bdc6be;
+  margin: 0 0 5mm;
+  padding-bottom: 3mm;
+}
+
+@media print {
+  .automation-sheet + .automation-sheet {
+    page-break-before: always;
+    break-before: page;
+  }
+  .automation-sheet + .automation-sheet .source-passage {
+    line-height: 1.9;
+  }
+  .automation-sheet .student-fields {
+    margin: 3mm 0 4mm;
+  }
+}
+
+.blank-tabs-toolbar > .automation-native-print {
+  margin-inline-start:auto;
+  background:#244e42;
+  color:white;
+}
+@media print {
+  .automation-native-print { display:none!important; }
+}

@@ -1,0 +1,14 @@
+/* Use the Value of Lies typography and distribute ten questions over one A4 page. */
+@media print {
+  main .paper { height:270mm; min-height:0; display:flex; flex-direction:column; }
+  main .sheet-heading, main .student-fields, main .directions, main .sheet-footer { flex-shrink:0; }
+  main .question-group { display:flex; flex-direction:column; flex:5 1 0; padding:12px 14px; margin:0 0 12px; }
+  main .question-group + .question-group { flex-grow:5; }
+  main .question-group h2 { flex-shrink:0; margin-bottom:11px; }
+  main .question-group ol { flex:1; display:flex; flex-direction:column; justify-content:space-between; }
+  main .question-item { flex-shrink:0; margin-bottom:10px; }
+  main .question-item:last-child { margin-bottom:0; }
+  main .statement { font-size:10.5pt; line-height:1.45; }
+  main .question-number, main .answer-choice, main .answer-label { font-size:11px; line-height:1.6; }
+  main .correction { font-size:8pt; line-height:1.35; margin-top:4px; }
+}

@@ -1,0 +1,6 @@
+.general-reader-controls{position:sticky;top:0;z-index:3;background:#edf0e8}
+.general-reader-controls .toolbar{position:static}
+.general-reader-controls .blank-tabs-toolbar{margin:0 auto;padding:12px 16px}
+.general-reader-controls .blank-tabs-print{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.general-reader-controls .blank-tabs-print>a:not(.material-print-link){color:#244e42;text-decoration:none;font-size:13px}
+@media print{.general-reader-controls{display:none!important}}

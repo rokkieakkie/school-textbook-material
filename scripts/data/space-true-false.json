@@ -1,0 +1,26 @@
+[
+  [
+    [1, "In 2018, Americans thought NASA received a smaller share of tax dollars than it actually did.", false, "They estimated 6.4 percent. The actual share was only 0.5 percent."],
+    [1, "NASA received more money in 2021 than the year before, but less than the president had proposed.", true, ""],
+    [2, "Some people object to spending money on space because they think problems on Earth should come first.", true, ""],
+    [3, "According to the passage, the cost of building a rocket is usually spread over many launches.", false, "Rockets cost millions of dollars and are typically used only once."],
+    [3, "The author lists preventing future extinction events as one possible benefit of space exploration.", true, ""],
+    [4, "The $30 billion mentioned in paragraph 4 was the cost of launching the SMAP satellite.", false, "It was the value of crops lost to drought in the American Midwest in 2012."],
+    [4, "A farmer outside the United States can use the soil data collected by SMAP free of charge.", true, ""],
+    [5, "DART is designed to warn people about an asteroid while leaving its path unchanged.", false, "DART tests whether a spacecraft can change the path of an approaching asteroid."],
+    [6, "NASA originally built its network of radio telescopes to measure the shape of Earth.", false, "The telescopes were first built to capture images of quasars in distant galaxies."],
+    [7, "NASA’s achievements on a small budget lead the author to imagine what space agencies could do with worldwide support.", true, ""]
+  ],
+  [
+    [1, "The business leaders named in the opening paragraph are building space agencies for their national governments.", false, "They are building their own commercial space agencies."],
+    [1, "Americans surveyed in 2018 wanted NASA to receive a larger share of tax dollars than they thought it already received.", true, ""],
+    [1, "NASA’s share of the national budget was higher in 2021 than at its peak during the Apollo era.", false, "The Apollo-era peak was 4.5 percent, compared with 0.5 percent in 2021."],
+    [2, "The question in paragraph 2 highlights a gap between public interest in space and government funding.", true, ""],
+    [3, "The author acknowledges that space programs can waste money while arguing that the expense brings real benefits.", true, ""],
+    [4, "SMAP can measure soil moisture, but it cannot tell frozen ground from thawed ground.", false, "SMAP measures soil moisture and identifies whether the ground is frozen or thawed."],
+    [5, "The author suggests that settling on Mars could improve humanity’s chances of surviving in the long term.", true, ""],
+    [6, "Scientists used GPS to find the precise locations of the radio telescopes before they worked out Earth’s shape.", false, "Locating the telescopes helped scientists determine Earth’s shape and later develop GPS."],
+    [6, "NASA first used the word “pixel” when describing how images could be sent from space back to Earth.", true, ""],
+    [7, "The final paragraph gives NASA alone credit for advancing our understanding of the universe.", false, "The author credits space agencies around the world and uses NASA as one example."]
+  ]
+]

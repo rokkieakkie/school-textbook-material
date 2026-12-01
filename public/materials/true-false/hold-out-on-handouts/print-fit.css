@@ -1,0 +1,5 @@
+/* These sets have ten items. Leave writing space between the shorter rows. */
+@media print {
+  .question-item { margin-bottom:30pt; }
+  .question-item:last-child { margin-bottom:0; }
+}

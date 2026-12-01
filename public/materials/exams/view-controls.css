@@ -1,0 +1,66 @@
+@import url("../blank-test/tabs.css");
+@import url("../general-test/reader.css");
+@import url("../native-print.css");
+
+.exam-reader-controls { z-index: 5; }
+.exam-reader-controls .exam-material-header {
+  position: static;
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #dce3d3;
+  background: #fafbf7;
+  color: #244e42;
+  font: 16px Arial, sans-serif;
+}
+.exam-material-header a, .exam-resource-links a {
+  color: #244e42;
+  font: 13px Arial, sans-serif;
+}
+.exam-material-header a { text-decoration: none; }
+.exam-view-controls, .exam-resource-links { box-sizing: border-box; }
+.exam-view-controls { font: 16px Arial, sans-serif; }
+.exam-view-controls .exam-view-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.27832em;
+}
+.exam-view-switch > :is(a, button, span) {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid #b8c5b0;
+  border-radius: 5px;
+  background: #fff;
+  color: #244e42;
+  text-decoration: none;
+  font: 14px Arial, sans-serif;
+}
+.exam-view-switch > :is([aria-current="page"], [aria-selected="true"]) {
+  color: #fff;
+  background: #244e42;
+  border-color: #244e42;
+}
+.exam-view-switch > button:disabled { color: #667164; cursor: default; }
+.exam-view-controls :focus-visible { outline: 2px solid #244e42; outline-offset: 2px; }
+.exam-reader-controls .exam-resource-links { margin-inline-start: auto; }
+.exam-resource-links a { text-decoration: none; }
+.exam-reader-controls .exam-resource-links:not(:has(a:not([hidden]))) { display: none; }
+@media (max-width: 600px) {
+  .exam-reader-controls .exam-material-header { padding: 12px; gap: 12px; }
+  .exam-material-header strong { width: 100%; }
+}
+@media print {
+  .exam-reader-controls { display: none !important; }
+}
+
+.exam-part-print-heading { display: none; }
+@media print {
+  .exam-legacy-paper.print-single-part > :not(.print-active-part),
+  .exam-legacy-paper .empty,
+  .exam-source-trailer { display: none !important; }
+  .print-single-part .exam-part-print-heading { display: block; font: bold 14pt Arial, sans-serif; }
+}

@@ -1,0 +1,26 @@
+[
+  [
+    [1, "A universal basic income would provide everyone with money regularly, regardless of their circumstances.", true, ""],
+    [1, "The author considers UBI a well-planned solution to social problems.", false, "The author describes UBI as poorly thought-out and says it could cause more problems than it solves."],
+    [2, "Giving every US citizen $10,000 a year would cost approximately $3.3 trillion annually.", true, ""],
+    [2, "An annual payment of $10,000 would exceed the individual poverty line in most US states.", false, "$10,000 is below the average individual poverty line in most states, which is closer to $12,000 and can be as high as $16,000."],
+    [3, "Studies mentioned in the passage strongly support the concern that UBI would encourage laziness.", false, "Studies find that the concern about discouraging work and encouraging laziness is mostly unsubstantiated."],
+    [3, "Employers might use UBI as an opportunity to pay their workers less.", true, ""],
+    [4, "According to Robert Greenstein, universal programs work well politically in the United States.", false, "Greenstein finds that universal programs do not work well politically in the United States."],
+    [4, "Expanding existing means-tested programs would cost less than introducing UBI.", true, ""],
+    [5, "Government-funded civil works projects could create jobs and improve citizens’ quality of life.", true, ""],
+    [6, "The final paragraph urges governments to introduce UBI immediately without further consideration.", false, "The final paragraph asks readers to think carefully before committing to UBI as a universal solution."]
+  ],
+  [
+    [1, "UBI would be available only to people who are unemployed.", false, "UBI would provide money to everyone, no matter their circumstances."],
+    [1, "The author suggests that an apparently simple solution may be more complicated than it seems.", true, ""],
+    [2, "The entire US budget in 2020 was $3.3 trillion.", false, "The entire US budget in 2020 was $4.8 trillion. The estimated annual cost of giving each citizen $10,000 was $3.3 trillion."],
+    [2, "According to the International Labour Office, funding UBI could require twenty to thirty percent of GDP in most countries.", true, ""],
+    [3, "Governments could introduce legal restrictions on how people spend their UBI payments.", true, ""],
+    [3, "The author argues that UBI would narrow the wealth gap and prevent inflation.", false, "The author warns that UBI could widen the wealth gap and possibly cause inflation."],
+    [4, "Means-tested programs require people to meet specific conditions to qualify for assistance.", true, ""],
+    [4, "The earned-income tax credit increases taxes on poor and middle-class families.", false, "The earned-income tax credit reduces taxes on poor and middle-class families."],
+    [5, "Under Edmund Phelps’s proposal, the government’s contribution would be unrelated to how much a worker earns.", false, "The government would match a percentage of workers’ earnings, so its contribution would depend on how much they earn."],
+    [6, "The phrase “not all that glitters is gold” suggests that an attractive idea may have serious drawbacks.", true, ""]
+  ]
+]

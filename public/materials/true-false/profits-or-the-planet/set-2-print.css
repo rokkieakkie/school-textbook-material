@@ -1,0 +1,4 @@
+@media print {
+  .paper-answers .question-item { margin-bottom:14pt; }
+  .paper-answers .question-group { break-inside:auto; }
+}

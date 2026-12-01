@@ -1,0 +1,4 @@
+.blank-tabs-print { display:flex; align-items:center; gap:12px; }
+.blank-tabs-print .print-link { color:white; background:#244e42; padding:10px 16px; border-radius:5px; text-decoration:none; }
+.blank-tabs-print .pdf-save { color:#244e42; font:14px Arial,sans-serif; }
+@media print { .blank-tabs-toolbar, .toolbar, .sheet-footer { display:none!important; } }

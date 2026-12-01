@@ -1,0 +1,19 @@
+body { font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK KR", sans-serif; }
+.exam-controls a { flex-basis: auto; margin: 0; }
+.exam-controls #questions-link { margin-inline-end: auto; }
+.exam-controls.blank-tabs-toolbar .sheet-print { margin-inline-start: 0; }
+.exam-controls [hidden], .exam-section[hidden] { display: none !important; }
+.exam-section h2 { margin: 1.5em 0 .25em; }
+.exam-section .key-table { margin-top: 0; }
+.key-table tbody th { font-size: .93em; }
+.key-note:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+.exam-key tr[id] { scroll-margin-top: 5rem; }
+
+@media print {
+  .exam-section h2 { font-size: 12pt; margin: 8pt 0 2pt; break-after: avoid; }
+  .exam-section .key-table { margin: 0; font-size: 10pt; }
+  .key-table th, .key-table td { padding: 2.25pt 4pt; }
+  .key-note { font-size: 9.3pt; line-height: 1.21; margin-top: 1.5pt; }
+  #vocabulary .key-note { display: inline; margin-inline-start: .5em; }
+  html:not(.section-view) #vocabulary { break-before: page; }
+}

@@ -1,0 +1,29 @@
+/* Size outer frames within the current printed column, including their borders. */
+@media print {
+  :is(main, .blank-document-panel) > :is(.general-passage-group, .word-bank) {
+    box-sizing: border-box;
+    width: calc(100% - 8mm);
+    max-width: 174mm;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2mm;
+    border: 0.9pt solid #555;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+    overflow-wrap: anywhere;
+  }
+
+  :is(main, .blank-document-panel) > p.empty:empty:last-child {
+    display: none;
+  }
+
+  .general-passage-group p, p.word-bank {
+    overflow-wrap: break-word;
+    overflow-wrap: anywhere;
+  }
+
+  :is(main.lies-general, .lies-general > .blank-document-panel) > :is(.general-passage-group, .word-bank) {
+    padding: 1pt 1mm;
+  }
+}

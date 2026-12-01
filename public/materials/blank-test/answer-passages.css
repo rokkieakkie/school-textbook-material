@@ -1,0 +1,18 @@
+#blank-document-answers p {overflow-wrap:normal;word-break:normal}
+#blank-document-answers [style*="text-decoration:underline"] {text-decoration:none!important}
+#blank-document-answers .blank-answer-mark {
+  background-color:#ffeb73!important;
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:2px;
+  -webkit-box-decoration-break:clone;
+  box-decoration-break:clone;
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+}
+#blank-document-answers .blank-answer-mark u {text-decoration:underline}
+#blank-document-answers .answer-paragraph-heading {break-after:avoid;page-break-after:avoid}
+#blank-document-answers .blank-answer-spacer {display:none}
+#blank-document-answers .blank-answer-heading {font-weight:700}
+#blank-document-answers .blank-answer-note {font-size:9pt;color:#555;line-height:1.4}
+#blank-document-answers .blank-unverified {font-size:9pt;color:#666}

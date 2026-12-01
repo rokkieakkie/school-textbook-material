@@ -1,0 +1,37 @@
+.source-passage { font:11pt/1.65 Georgia,"Times New Roman",serif; border:1px solid #bdc6be; padding:16px 18px; }
+.blank-set-1 .source-passage { font-size:11.5pt; line-height:1.8; border:0; padding:0; }
+.source-passage p { margin:0 0 .7em; overflow-wrap:break-word; }
+.source-passage .source-label { font:600 9px/1.3 Arial,sans-serif; color:#657368; letter-spacing:.4px; margin:7px 0 3px; break-after:avoid; }
+.source-passage .source-empty,.source-passage .source-meta { display:none; }
+.source-passage .item { position:relative; padding-left:1.8em; }
+.source-passage .number { position:absolute; left:0; }
+.source-passage .source-blank { display:inline-block; width:var(--blank-width,8ch); max-width:100%; border-bottom:1px solid currentColor; height:.95em; vertical-align:baseline; white-space:normal; }
+.source-passage .word-bank { border:1px solid #9daa9e; padding:6px; }
+.source-passage .blank-answer-mark,.source-passage u { font-weight:700; }
+.source-passage mark { background:#ffeb73; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+.variant-chooser { max-width:210mm; margin:14px auto; display:flex; gap:8px; align-items:center; color:#244e42; font:14px Arial,sans-serif; padding:0 16px; }
+.variant-chooser select { color:inherit; font:inherit; padding:6px 9px; }
+@media (max-width:600px) { .source-passage,.blank-set-1 .source-passage { font-size:15px; } }
+@media print {
+  .variant-chooser,.material-preview-bar,#school-print-notice,[data-print-unavailable] { display:none !important; }
+  .paper .source-passage { font:10.5pt/1.26 Arial,sans-serif; padding:0; border:0; }
+  .source-passage p { margin:0 0 4pt; }
+  .source-passage .source-label { margin:3pt 0 1pt; }
+  .source-passage .source-blank { max-width:14ch; }
+  .paper.tight .source-passage { line-height:1.16; }
+  .paper.tight .source-passage p { margin-bottom:2pt; }
+  .paper.columns .source-passage { columns:2; column-gap:5mm; font:9.5pt/1.16 Arial,sans-serif; }
+  .paper.columns .source-passage p { margin:0 0 2pt; }
+  .paper.columns .source-passage .source-blank { max-width:9ch; }
+}
+@page long-blank { size:A4 portrait; margin:8mm; }
+@media print {
+  .paper.columns { page:long-blank; }
+  .paper.columns .source-passage { font-size:9.25pt; line-height:1.13; column-gap:5mm; }
+  .paper.columns .source-passage p { margin-bottom:1.5pt; break-inside:auto; orphans:2; widows:2; }
+}
+@media print {
+  .paper.long-review .source-passage { font-size:9pt; line-height:1.12; }
+  .paper.long-review .source-passage p { margin-bottom:1pt; }
+  .paper.long-review .source-passage .source-blank { max-width:8ch; }
+}

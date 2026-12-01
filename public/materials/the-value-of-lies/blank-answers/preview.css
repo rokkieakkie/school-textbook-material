@@ -1,0 +1,12 @@
+.lies-answer-print { min-height:100vh; background:#edf0e8; }
+.lies-answer-print .material-preview-bar { flex-wrap:wrap; }
+.lies-answer-print .material-preview-bar div { display:flex; align-items:center; gap:8px; }
+.lies-answer-paper { display:block; width:min(210mm,100%); height:auto; margin:16px auto; background:#fff; box-shadow:0 2px 12px #20382c24; }
+.lies-print-help { padding:8px 16px; margin:0; text-align:center; color:#244e42; background:white; font-size:14px; }
+.lies-print-help a { text-decoration:underline; }
+@page liesAnswer { size:A4 portrait; margin:0; }
+@media print {
+  .lies-answer-print { page:liesAnswer; min-height:0; margin:0; padding:0; background:white; }
+  .lies-answer-print .material-preview-bar, .lies-print-help { display:none !important; }
+  .lies-answer-paper { width:100%; height:auto; max-height:100vh; margin:0; box-shadow:none; break-inside:avoid; print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+}

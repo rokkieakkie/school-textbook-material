@@ -1,0 +1,40 @@
+@page { size:A4 portrait; margin:12mm; }
+@page lies-general { size:A4 portrait; margin:9mm; }
+@media print {
+  body { margin:0; padding:0; font-family:Arial,sans-serif; background:white; }
+  .toolbar, nav, .material-preview-bar, .general-reader-controls, .blank-tabs-toolbar,
+  .print-notice, #school-print-notice, [data-print-unavailable] { display:none !important; }
+  main { margin:0; padding:0; max-width:none; }
+  .paper { padding:0; margin:0; min-height:0; }
+  .sheet-heading { margin:0 0 6pt; padding:0 0 5pt; }
+  .sheet-heading h1 { font:700 15pt/1.2 Arial,sans-serif; margin:3pt 0; }
+  .sheet-heading .eyebrow, .sheet-footer { display:none; }
+  .student-fields, .directions { margin:5pt 0; }
+  .question-group { border:0; margin:9pt 0; padding:0; }
+  .question-group h2 { margin:0 0 6pt; }
+  .question-item { margin:0 0 20pt; }
+  .statement { font:11pt/1.35 Arial,sans-serif; }
+  .correction { font:9pt/1.25 Arial,sans-serif; }
+
+  /* Existing vocabulary navigation chooses the paper using its question/answer anchor. */
+  html[data-voca-side="answers"] #questions.voca-paper,
+  html:not([data-voca-side="answers"]) #answers.voca-paper { display:none !important; }
+  section.voca-paper { padding:0; margin:0; border:0; break-before:auto; }
+  .voca-paper .voca-paper-title { font:700 14pt/1.15 Arial,sans-serif; margin:0 0 5pt; }
+  .voca-paper .voca-test-section { margin:6pt 0 0; }
+  .voca-paper .voca-section-title { font:700 10pt/1.16 Arial,sans-serif; margin:2pt 0; }
+  .voca-paper .voca-directions, .voca-paper .word-bank { font:9.5pt/1.18 Arial,sans-serif; padding:3pt; margin:3pt 0; }
+  .voca-paper .voca-question { margin:3pt 0; }
+  .voca-paper .voca-options, .voca-paper .item { font:10pt/1.22 Arial,sans-serif; margin:2pt 0; white-space:normal; }
+  .voca-paper .voca-options { padding-left:18pt; }
+  .voca-paper + .voca-paper { break-before:auto; }
+
+  .lies-translation p { font:10.5pt/1.18 Arial,sans-serif; margin:1.5pt 0; white-space:normal; }
+  .lies-general { page:lies-general; column-count:2; column-gap:4mm; }
+  .lies-general .item { padding-left:13pt; }
+  .lies-general p { break-inside:auto; font:9.25pt/1.14 Arial,sans-serif; margin:1pt 0; white-space:normal; }
+  .lies-general span[style*="underline"] { white-space:pre-wrap; }
+  .lies-general .general-passage-group { padding:1pt 3pt; margin:2pt 0; }
+  .lies-general .general-passage-group > p { margin:0 0 2pt; }
+  :is(.lies-general,.lies-translation) p.empty:not(:has(.number)) { display:none; }
+}

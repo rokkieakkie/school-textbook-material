@@ -1,0 +1,58 @@
+/* Leave room for handwriting between lines and separate each paragraph. */
+.passage-group,
+.blank-set-1 .source-passage {
+  padding: 0;
+  border: 0;
+}
+
+.passage,
+.blank-set-1 .source-passage {
+  font: 1.0625rem/1.95 Georgia, 'Times New Roman', serif;
+}
+
+.passage-group .paragraph,
+.source-passage p.paragraph {
+  margin: 0 0 1.55rem;
+}
+
+.passage-group .paragraph:last-child,
+.source-passage p.paragraph:last-child {
+  margin-bottom: 0;
+}
+
+.paragraph h2 {
+  margin-bottom: .35rem;
+}
+
+.cloze-slot.choice { white-space: normal; }
+.cloze-slot .cloze-line,
+.source-passage .source-blank { min-width: 8ch; }
+.cloze-answer { color: #b62424; background: transparent; }
+.blank-tabs-print a { color: white; }
+
+@media screen and (max-width: 600px) {
+  .paper { padding: 24px 18px; }
+  .cloze-slot.blank { white-space: normal; }
+}
+
+@page { size: A4 portrait; margin: 13mm 14mm; }
+
+@media print {
+  .paper + .paper { break-before: page; }
+  .paper + .paper .sheet-heading { display: block !important; }
+  .sheet-heading { margin-bottom: 9pt; padding-bottom: 6pt; }
+  .student-fields { margin-bottom: 11pt; }
+
+  .passage,
+  .paper.blank-set-1 .source-passage {
+    font: 12.5pt/1.85 Georgia, 'Times New Roman', serif;
+  }
+
+  .passage-group .paragraph,
+  .source-passage p.paragraph {
+    break-inside: avoid;
+    margin-bottom: 17pt;
+  }
+
+  .paragraph h2 { margin-bottom: 3pt; }
+}

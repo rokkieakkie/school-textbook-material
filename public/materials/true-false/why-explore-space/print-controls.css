@@ -1,0 +1,3 @@
+.blank-tabs-print { display:flex; align-items:center; gap:12px; }
+.blank-tabs-print a[download], .toolbar a[download] { color:#244e42; font:13px Arial,sans-serif; }
+.toolbar a.print-link { color:#fff; }

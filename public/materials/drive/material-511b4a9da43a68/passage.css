@@ -1,0 +1,27 @@
+@import url("../../general-test/passage-groups.css");
+
+@media print {
+  main > p:first-child {
+    margin: 0 0 6pt;
+  }
+
+  main > .empty:has(~ .general-passage-group) {
+    display: none;
+  }
+
+  main > .general-passage-group {
+    margin: 0;
+    padding: 2mm 2.5mm;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .general-passage-group + p.empty {
+    display: none;
+  }
+
+  .general-passage-group > p {
+    line-height: 1.2;
+    margin-bottom: 4pt;
+  }
+}

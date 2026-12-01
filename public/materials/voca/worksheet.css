@@ -1,0 +1,27 @@
+@media screen {
+  .voca-views { display:flex; gap:8px; justify-content:center; margin:16px 0; }
+  .voca-views a { padding:8px 16px; border:1px solid #b8c5b0; border-radius:5px; background:white; color:#244e42; text-decoration:none; font-size:14px; }
+  html[data-voca-side="questions"] a[href="#questions"],
+  html[data-voca-side="answers"] a[href="#answers"] { background:#244e42; color:white; }
+  html[data-voca-side="questions"] #answers,
+  html[data-voca-side="answers"] #questions { display:none; }
+  html[data-voca-side="answers"] div#answers { border:0; margin:0; padding:0; }
+}
+@media print {
+  .voca-medium { --voca-row-gap:6pt; }
+  .voca-close { --voca-row-gap:4pt; }
+  .voca-write-in { display:inline-block; white-space:pre; border-bottom:0.75pt solid currentColor; text-decoration:none !important; line-height:1; }
+  .voca-paper-label { margin:0 0 3pt; font:700 10pt Arial,sans-serif; }
+  .voca-paper .word-bank { white-space:normal; word-spacing:4pt; }
+  .voca-paper:is(#questions, #answers) .voca-question { margin:var(--voca-row-gap, 8pt) 0; }
+  .voca-paper:is(#questions, #answers) .item { font:10.5pt/1.25 Arial,sans-serif; }
+
+  .voca-paper.voca-original > .empty, .voca-paper.voca-original .print-stray { display:none; }
+  .voca-paper.voca-original table { width:100%; margin:5pt 0; border-collapse:collapse; }
+  .voca-paper.voca-original td { padding:3pt; vertical-align:middle; }
+  .voca-paper.voca-original td p { height:auto; min-height:0; margin:0; font:10pt/1.22 Arial,sans-serif; }
+  .voca-paper.voca-original > p { margin:5pt 0; font:10.5pt/1.25 Arial,sans-serif; }
+  .voca-paper.voca-original .voca-paper-title { font:700 14pt/1.18 Arial,sans-serif; margin:0 0 6pt; }
+  .voca-paper.voca-original > .item { margin:8pt 0; }
+  .voca-paper.voca-original tr { break-inside:avoid; }
+}

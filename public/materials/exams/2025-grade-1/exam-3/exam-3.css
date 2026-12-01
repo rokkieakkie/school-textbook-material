@@ -1,0 +1,30 @@
+body{font-family:Arial,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans CJK KR',sans-serif}
+[hidden]{display:none!important}
+.exam-controls a{margin:0;flex:0 1 auto}
+.exam-controls .sheet-print{margin-inline-start:auto}
+.exam-controls{flex-wrap:wrap}
+.exam-section h2{font-size:1.3rem;margin:1.25em 0 .25em}
+.reading p{overflow-wrap:break-word}
+.reason-source{color:#48544e;font-size:.92rem;margin-bottom:.7em}
+.student-mark{color:#284b58;font-size:.91em;margin-top:.4em}
+.student-mark,.exam-key-note{word-break:keep-all;overflow-wrap:anywhere}
+.questions{margin:1.15em 0}
+.item-extra p+p{margin-top:.3em}
+.question .points{font-weight:600}
+.exam-key .exam-key-note{color:#174785}
+.choice-pair{width:auto;margin:0 0 .4em}
+.choice-pair :is(th,td){padding:.05em 1em .05em 0}
+.choice-pair .exam-correct{color:#a02028;font-weight:700}
+.exam-section{scroll-margin-top:4rem}
+@media print{
+ nav, .source-link{display:none!important}
+ body{font-size:10.5pt;line-height:1.22}
+ .questions{break-before:auto;page-break-before:auto;margin:8pt 0 0}
+ .exam-section h2{font-size:12.5pt;margin:5pt 0 2pt;break-after:avoid}
+ .exam-section+.exam-section{break-before:page}
+ .reading{box-decoration-break:clone}
+ .reading p{widows:3;orphans:3}
+ .question{margin-bottom:6pt}
+ .student-mark{font-size:9pt}
+ .choices li,.student-mark,.exam-key-note{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}

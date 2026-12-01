@@ -1,0 +1,24 @@
+.print-page-image { display: none; }
+
+/* The two typeset sheets already include their own printer-safe margins. */
+@page { size: A4 portrait; margin: 0; }
+
+@media print {
+  .paper > :not(.print-page-image),
+  .paper + .paper > .sheet-heading { display: none !important; }
+
+  .paper { break-inside: avoid; }
+  .paper + .paper { page-break-before: always; break-before: page; }
+
+  .paper > .print-page-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 210mm;
+    max-height: 284mm;
+    max-height: min(284mm, 96vh);
+    margin: 0 auto;
+    object-fit: contain;
+    object-position: top center;
+  }
+}

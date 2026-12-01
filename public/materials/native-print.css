@@ -1,0 +1,11 @@
+.exam-passage .exam-passage-target { font-weight: 700; }
+.blank-tabs-toolbar > .sheet-print {
+  margin-inline-start:auto; background:#244e42; color:white;
+  border:1px solid #244e42; border-radius:5px; padding:9px 14px;
+  font:600 14px/1.25 Arial,sans-serif; cursor:pointer;
+}
+.blank-tabs-print:empty {display:none;}
+@media print {
+  [data-school-print], [data-automation-native-print], [data-browser-print],
+  #native-print-status, [data-current-print], [data-print-sheet], [data-sheet-print] {display:none!important;}
+}
