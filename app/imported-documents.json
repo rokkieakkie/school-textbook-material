@@ -5210,5 +5210,61 @@
       "href": "/materials/exams/2024-grade-2/exam-2/questions.html?section=learning-by-living",
       "description": "2024 Academic English · Exam 2 · Questions and answers · Print"
     }
+  },
+  {
+    "id": "grade-2-2024-exam-3-questions",
+    "title": "2024 Exam 3",
+    "grade": 2,
+    "unit": "",
+    "lesson": "",
+    "filename": "2024 Exam 3 · Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-3/questions.html",
+      "description": "Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-3-media-coverage-of-stars-questions",
+    "title": "Media Coverage of Stars · 2024 Exam 3",
+    "grade": 2,
+    "unit": "3",
+    "lesson": "2",
+    "filename": "Media Coverage of Stars · 2024 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-3/questions.html?section=media-coverage-of-stars",
+      "description": "2024 Academic English · Exam 3 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-3-the-value-of-lies-questions",
+    "title": "The Value of Lies · 2024 Exam 3",
+    "grade": 2,
+    "unit": "5",
+    "lesson": "1",
+    "filename": "The Value of Lies · 2024 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-3/questions.html?section=the-value-of-lies",
+      "description": "2024 Academic English · Exam 3 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-3-why-explore-space-questions",
+    "title": "Why Explore Space? · 2024 Exam 3",
+    "grade": 2,
+    "unit": "6",
+    "lesson": "1",
+    "filename": "Why Explore Space? · 2024 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-3/questions.html?section=why-explore-space",
+      "description": "2024 Academic English · Exam 3 · Questions and answers · Print"
+    }
   }
 ]
