@@ -5378,5 +5378,61 @@
       "href": "/materials/exams/2025-grade-2/exam-1/questions.html?section=homeschooled-kids-miss-out",
       "description": "2025 Academic English · Exam 1 · Questions and answers · Print"
     }
+  },
+  {
+    "id": "grade-2-2025-exam-2-questions",
+    "title": "2025 Exam 2",
+    "grade": 2,
+    "unit": "",
+    "lesson": "",
+    "filename": "2025 Exam 2 · Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-2/questions.html",
+      "description": "Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-2-thinking-twice-about-schools-questions",
+    "title": "Thinking Twice About Schools · 2025 Exam 2",
+    "grade": 2,
+    "unit": "8",
+    "lesson": "1",
+    "filename": "Thinking Twice About Schools · 2025 Exam 2 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-2/questions.html?section=thinking-twice-about-schools",
+      "description": "2025 Academic English · Exam 2 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-2-are-geniuses-normal-questions",
+    "title": "Are Geniuses Normal? · 2025 Exam 2",
+    "grade": 2,
+    "unit": "9",
+    "lesson": "2",
+    "filename": "Are Geniuses Normal? · 2025 Exam 2 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-2/questions.html?section=are-geniuses-normal",
+      "description": "2025 Academic English · Exam 2 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-2-a-case-against-animal-testing-questions",
+    "title": "A Case Against Animal Testing · 2025 Exam 2",
+    "grade": 2,
+    "unit": "11",
+    "lesson": "2",
+    "filename": "A Case Against Animal Testing · 2025 Exam 2 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-2/questions.html?section=a-case-against-animal-testing",
+      "description": "2025 Academic English · Exam 2 · Questions and answers · Print"
+    }
   }
 ]
