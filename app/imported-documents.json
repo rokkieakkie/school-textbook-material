@@ -5434,5 +5434,61 @@
       "href": "/materials/exams/2025-grade-2/exam-2/questions.html?section=a-case-against-animal-testing",
       "description": "2025 Academic English · Exam 2 · Questions and answers · Print"
     }
+  },
+  {
+    "id": "grade-2-2025-exam-3-questions",
+    "title": "2025 Exam 3",
+    "grade": 2,
+    "unit": "",
+    "lesson": "",
+    "filename": "2025 Exam 3 · Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-3/questions.html",
+      "description": "Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-3-creative-people-are-different-questions",
+    "title": "Creative People Are Different · 2025 Exam 3",
+    "grade": 2,
+    "unit": "9",
+    "lesson": "1",
+    "filename": "Creative People Are Different · 2025 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-3/questions.html?section=creative-people-are-different",
+      "description": "2025 Academic English · Exam 3 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-3-a-case-against-animal-testing-questions",
+    "title": "A Case Against Animal Testing · 2025 Exam 3",
+    "grade": 2,
+    "unit": "11",
+    "lesson": "2",
+    "filename": "A Case Against Animal Testing · 2025 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-3/questions.html?section=a-case-against-animal-testing",
+      "description": "2025 Academic English · Exam 3 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-3-the-case-for-local-food-questions",
+    "title": "The Case for Local Food · 2025 Exam 3",
+    "grade": 2,
+    "unit": "12",
+    "lesson": "2",
+    "filename": "The Case for Local Food · 2025 Exam 3 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-3/questions.html?section=the-case-for-local-food",
+      "description": "2025 Academic English · Exam 3 · Questions and answers · Print"
+    }
   }
 ]
