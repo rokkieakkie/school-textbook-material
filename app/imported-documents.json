@@ -5098,5 +5098,61 @@
       "href": "/materials/exams/2025-grade-1/exam-4/questions.html?section=plant-powered-living",
       "description": "Questions and answers · Print"
     }
+  },
+  {
+    "id": "grade-2-2024-exam-1-questions",
+    "title": "2024 Exam 1",
+    "grade": 2,
+    "unit": "",
+    "lesson": "",
+    "filename": "2024 Exam 1 · Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-1/questions.html",
+      "description": "Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-1-caring-about-what-others-think-questions",
+    "title": "Caring About What Others Think · 2024 Exam 1",
+    "grade": 2,
+    "unit": "1",
+    "lesson": "1",
+    "filename": "Caring About What Others Think · 2024 Exam 1 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-1/questions.html?section=caring-about-what-others-think",
+      "description": "2024 Academic English · Exam 1 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-1-dont-go-along-to-get-along-questions",
+    "title": "Don’t Go Along to Get Along · 2024 Exam 1",
+    "grade": 2,
+    "unit": "1",
+    "lesson": "2",
+    "filename": "Don’t Go Along to Get Along · 2024 Exam 1 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-1/questions.html?section=dont-go-along-to-get-along",
+      "description": "2024 Academic English · Exam 1 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2024-exam-1-sport-or-art-questions",
+    "title": "Sport or Art? · 2024 Exam 1",
+    "grade": 2,
+    "unit": "2",
+    "lesson": "1",
+    "filename": "Sport or Art? · 2024 Exam 1 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-05T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2024-grade-2/exam-1/questions.html?section=sport-or-art",
+      "description": "2024 Academic English · Exam 1 · Questions and answers · Print"
+    }
   }
 ]
