@@ -5490,5 +5490,47 @@
       "href": "/materials/exams/2025-grade-2/exam-3/questions.html?section=the-case-for-local-food",
       "description": "2025 Academic English · Exam 3 · Questions and answers · Print"
     }
+  },
+  {
+    "id": "grade-2-2025-exam-4-questions",
+    "title": "2025 Exam 4",
+    "grade": 2,
+    "unit": "",
+    "lesson": "",
+    "filename": "2025 Exam 4 · Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-06T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-4/questions.html",
+      "description": "Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-4-modern-intensive-parenting-questions",
+    "title": "Modern Intensive Parenting · 2025 Exam 4",
+    "grade": 2,
+    "unit": "4",
+    "lesson": "2",
+    "filename": "Modern Intensive Parenting · 2025 Exam 4 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-06T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-4/questions.html?section=modern-intensive-parenting",
+      "description": "2025 Academic English · Exam 4 · Questions and answers · Print"
+    }
+  },
+  {
+    "id": "grade-2-2025-exam-4-an-aging-world-questions",
+    "title": "An Aging World · 2025 Exam 4",
+    "grade": 2,
+    "unit": "10",
+    "lesson": "1",
+    "filename": "An Aging World · 2025 Exam 4 Questions.pdf",
+    "size": 0,
+    "created_at": "2026-12-06T00:00:00+09:00",
+    "document": {
+      "href": "/materials/exams/2025-grade-2/exam-4/questions.html?section=an-aging-world",
+      "description": "2025 Academic English · Exam 4 · Questions and answers · Print"
+    }
   }
 ]
