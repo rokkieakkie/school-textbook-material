@@ -20,7 +20,7 @@ body {font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK
 .exam-correction {margin:.2em 0 .35em;padding:.25em .6em;border-left:3px solid #c2410c;background:#fff7ed;color:#9a3412;font-size:.92em;}
 @media print {
  .exam-section h2 {margin:4pt 0 2pt;font-size:12pt;break-after:avoid;}
- .exam-section+.exam-section {break-before:page;}
+ .exam-section:not([hidden]) ~ .exam-section:not([hidden]) {break-before:page;}
  .questions {break-before:auto;page-break-before:auto;margin:7pt 0 0;}
  .reading {box-decoration-break:clone;}
 }
