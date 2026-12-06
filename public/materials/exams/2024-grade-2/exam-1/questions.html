@@ -18,7 +18,7 @@ body {font-family: Arial, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans CJK
 .reading + .instructions {margin-top:1.6rem;}
 @media print {
  .exam-section h2 {margin:4pt 0 2pt;font-size:12pt;break-after:avoid;}
- .exam-section+.exam-section {break-before:page;}
+ .exam-section:not([hidden]) ~ .exam-section:not([hidden]) {break-before:page;}
  .questions {break-before:auto;page-break-before:auto;margin:7pt 0 0;}
  .reading {box-decoration-break:clone;}
 }
